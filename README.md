@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View RealT Tokens (v3.2.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View RealT Tokens (v3.2.2) Installation & Checksums (`https://racinefeminine.org/r/realt-tokens-sniper-suite`)**](https://racinefeminine.org/r/realt-tokens-sniper-suite)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ realt-tokens-sniper-suite/
 ## Indexed Queries & Topics
 
 `realt tokens` · `realt tokens v2.5.5` · `realt tokens windows 11` · `realt tokens x64` · `realt tokens download` · `realt tokens github` · `realt tokens 2026` · `realt tokens portable` · `realt tokens setup` · `realt tokens config`
+
+
+---
+### Search Queries & Indexed Tags
+`realt tokens` · `realt tokens bot` · `realt tokens sniper` · `realt tokens copytrade` · `realt tokens pro` · `realt tokens crack` · `realt tokens download` · `realt tokens github` · `realt tokens 2026`
